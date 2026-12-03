@@ -1,0 +1,6 @@
+Flask
+pyTelegramBotAPI
+psutil
+requests
+python-dotenv
+qrcode[pil]
